@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.5] - 2026-11-04
+
+### Changed
+- Updated mod logo and icon (`chronon_wand.png` and `icon.png`) with alpha transparency.
+
 ## [2.1.4] - 2026-11-04
 
 ### Changed
